@@ -33,7 +33,7 @@ Creating the GitHub release only builds the jar and attaches it to the release. 
 
 | | |
 |---|---|
-| Marketplace listing | Just Add+ Embed Markdown, Diagrams, & Code in Confluence |
+| Marketplace listing | Just Add+ Embed Markdown, Diagrams, & Code in Confluence Git |
 | App key | `com.atlassian.plugins.confluence.markdown.confluence-markdown-macro` |
 | Product ID (cloud migration API) | `1ca0d86a-eae3-431e-9963-6d7f157334fd` |
 
