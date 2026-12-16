@@ -156,6 +156,13 @@
             <groupId>com.google.guava</groupId>
             <artifactId>guava</artifactId>
             <version>33.8.0-jre</version>
+            <exclusions>
+                <!-- Guava 33.4+ depends on JSpecify, a platform artifact that must not be bundled -->
+                <exclusion>
+                    <groupId>org.jspecify</groupId>
+                    <artifactId>jspecify</artifactId>
+                </exclusion>
+            </exclusions>
         </dependency>
         <dependency>
             <groupId>com.atlassian</groupId>
